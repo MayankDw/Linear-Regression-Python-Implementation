@@ -26,7 +26,8 @@ Where:
 The implementation uses the **Normal Equation** method to find optimal parameters:
 
 1. **Data Preparation**: Add a column of ones to the feature matrix for the intercept term
-2. **Parameter Calculation**: Use the formula θ = (X^T X)^(-1) X^T y
+2. **Parameter Calculation**: Use the formula 
+    θ = (X^T X)^(-1) X^T y
 3. **Prediction**: Calculate predictions using the learned parameters
 4. **Evaluation**: Compute R-squared and Mean Squared Error metrics
 
@@ -61,9 +62,9 @@ The implementation uses the **Normal Equation** method to find optimal parameter
 - `sample_data.py`: Generates three realistic datasets for testing
 
 ### Sample Datasets
-1. **House Price Prediction**: Predicts house prices based on size, bedrooms, age, and location
-2. **Sales Forecasting**: Predicts sales based on advertising spend, salespeople, market size, and competition
-3. **Student Performance**: Predicts final scores based on study hours, sleep, attendance, and previous GPA
+1. **House Price Prediction**: Predicts house prices based on size, bedrooms, age, location
+2. **Sales Forecasting**: Predicts sales based on advertising spend, salespeople, market size, competition
+3. **Student Performance**: Predicts final scores based on study hours, sleep, attendance, previous GPA
 
 ## Usage Example
 
